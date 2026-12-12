@@ -1,6 +1,6 @@
 cask "kumone" do
-  version "0.4.0"
-  sha256 "332356c88886dbdea4df8e29c9f92e9b92fbdb1f96e77bf77f545107342723aa"
+  version "0.4.1"
+  sha256 "d0cd68de558916844ef1633f5e122d632cce9d925921f568c1208ac3a7b8c72e"
 
   url "https://github.com/missuo/kumone/releases/download/v#{version}/Kumone-#{version}.zip"
   name "Kumone"
