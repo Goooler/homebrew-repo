@@ -50,7 +50,7 @@ end
 
 If the application provides **separate packages for Apple Silicon (arm64) and Intel (x86_64)**, use this format.
 
-**Reference:** [`Casks/clash-bar.rb`](Casks/clash-bar.rb)
+**Reference:** [`Casks/fl-clash.rb`](Casks/fl-clash.rb)
 
 **Template:**
 
