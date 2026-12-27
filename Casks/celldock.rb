@@ -1,6 +1,6 @@
 cask "celldock" do
-  version "0.3.7"
-  sha256 "5d5d11562c77005acd284f58a03f16117869289e6fefec7ed8ed85abea1e5b56"
+  version "0.3.8"
+  sha256 "6e47005b2a0c6fd31e099b8114de2d34a8ea38d5988ddd2811e4667bda22cddd"
 
   url "https://github.com/celldock/celldock-for-mac/releases/download/#{version}/CellDock-#{version}.dmg"
   name "CellDock"
