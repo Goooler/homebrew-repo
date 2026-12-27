@@ -3,4 +3,9 @@
   extends: [
     'github>goooler/renovate-config:default.json5',
   ],
+  // Renovate's homebrew manager only supports simple formulas (no casks or multi-arch).
+  // Package bumps are handled by `.github/workflows/auto-bump.yml` via `brew bump`.
+  homebrew: {
+    enabled: false,
+  },
 }
